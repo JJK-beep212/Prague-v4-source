@@ -1,0 +1,11 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  # build.cjs bundles game.js with esbuild and embeds every asset in one HTML file.
+  # Its first argument is the output path; index.html makes the game the home page.
+  command = "mkdir -p dist && node build.cjs dist/index.html"
+  publish = "dist"
+
+[build.environment]
+  # The README asks for Node.js 22.
+  NODE_VERSION = "22"
