@@ -1,0 +1,32 @@
+CC0 models from https://tevy.dev/models/ (plane-tree), converted to embedded GLB with JPG and PNG maps.
+CC0 textures from https://polyhaven.com/a/cobblestone_floor_01 and https://polyhaven.com/a/rough_plaster_03
+Meshoptimizer Copyright (C) 2016-2026, by Arseny Kapoulkine, MIT license below.
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+Additional CC0 models from https://tevy.dev/models/ (hatchback, family-sedan, police-car, delivery-van, park-bench, city-street-lamp, bakers-awning-stall, concrete-planter)
+CC0 sky texture from https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+
+Character geometry, clothing, hair, eyes and textures: CC0, MakeHuman/MPFB, via https://github.com/lolgg313/Heaven3D/tree/main/packages/mh_characters/assets
+Asset provenance: https://github.com/lolgg313/Heaven3D/blob/main/packages/mh_characters/ASSETS_LICENSE.md
+Idle poses adapted from Quaternius Universal Animation Library 1 and 2, CC0, https://quaternius.com/packs/universalanimationlibrary.html
+Recorded movement: CMU Graphics Lab Motion Capture Database, trials 02_01 and 02_03. The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217. BVH source via https://github.com/una-dinosauria/cmu-mocap/tree/master/data/002
+Motion data was cropped, adapted to different body proportions and retargeted for use in this game. CMU permits use in products but prohibits direct resale of its motion data, including in converted form. https://mocap.cs.cmu.edu/
